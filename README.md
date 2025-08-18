@@ -1,2 +1,2 @@
 # aula02
-aprendendo a mexer no Alice
+aprendendo a configurar e criar em Alice
